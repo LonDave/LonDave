@@ -42,7 +42,7 @@ I'm always exploring new technologies, taking on different challenges, and expan
 ![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=flat&logo=virtualbox&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
-![Antigravity](https://img.shields.io/badge/Antigravity-4285F4?style=flat&logoColor=white)
+![Antigravity](https://img.shields.io/badge/Google%20Antigravity-4285F4?logo=google&logoColor=white)
 
 #### API Development & Testing
 
